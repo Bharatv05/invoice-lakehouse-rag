@@ -1,0 +1,51 @@
+question,kind,expected,source
+How many days do we have to pay V015?,answerable,15.0,V015-payment-terms
+What are the payment terms for V018?,answerable,60.0,V018-payment-terms
+When is an invoice from V020 due?,answerable,15.0,V020-payment-terms
+How long can we wait before paying V019?,answerable,60.0,V019-payment-terms
+How many days do we have to pay V007?,answerable,15.0,V007-payment-terms
+What are the payment terms for V003?,answerable,15.0,V003-payment-terms
+When is an invoice from V013 due?,answerable,15.0,V013-payment-terms
+How long can we wait before paying V009?,answerable,15.0,V009-payment-terms
+What is the late payment penalty for V016?,answerable,2.5,V016-late-payment
+What happens if we pay V006 late?,answerable,2.0,V006-late-payment
+How much extra does V004 charge on overdue invoices?,answerable,2.5,V004-late-payment
+What monthly fee applies if we miss V015's due date?,answerable,2.0,V015-late-payment
+What is the late payment penalty for V010?,answerable,2.5,V010-late-payment
+What happens if we pay V003 late?,answerable,2.5,V003-late-payment
+How much extra does V002 charge on overdue invoices?,answerable,2.0,V002-late-payment
+What monthly fee applies if we miss V009's due date?,answerable,1.5,V009-late-payment
+How fast does V002 deliver?,answerable,5.0,V002-delivery
+What is the delivery time for V013?,answerable,14.0,V013-delivery
+How soon will goods arrive from V015?,answerable,10.0,V015-delivery
+How many days after a purchase order does V006 ship goods?,answerable,14.0,V006-delivery
+How fast does V001 deliver?,answerable,14.0,V001-delivery
+What is the delivery time for V014?,answerable,14.0,V014-delivery
+How soon will goods arrive from V009?,answerable,14.0,V009-delivery
+How many days after a purchase order does V020 ship goods?,answerable,10.0,V020-delivery
+How long is the warranty from V002?,answerable,12.0,V002-warranty
+How many months are goods from V020 covered?,answerable,12.0,V020-warranty
+"If a product from V007 breaks, how long are we protected?",answerable,6.0,V007-warranty
+What guarantee period does V008 offer?,answerable,6.0,V008-warranty
+How long is the warranty from V001?,answerable,6.0,V001-warranty
+How many months are goods from V013 covered?,answerable,12.0,V013-warranty
+"If a product from V017 breaks, how long are we protected?",answerable,18.0,V017-warranty
+What guarantee period does V006 offer?,answerable,12.0,V006-warranty
+How do we end the contract with V015?,answerable,90.0,V015-termination
+What notice period does V019 need?,answerable,60.0,V019-termination
+How many days of notice to cancel with V007?,answerable,90.0,V007-termination
+How early must we tell V017 that we are leaving?,answerable,90.0,V017-termination
+How do we end the contract with V008?,answerable,90.0,V008-termination
+What notice period does V011 need?,answerable,90.0,V011-termination
+How many days of notice to cancel with V005?,answerable,30.0,V005-termination
+How early must we tell V016 that we are leaving?,answerable,60.0,V016-termination
+How much did we spend with V001?,not_found,,
+Who is the CEO of V003?,not_found,,
+What discount does V015 give on large orders?,not_found,,
+What is the phone number of V009?,not_found,,
+Which city is V014 based in?,not_found,,
+What is the late payment penalty?,no_vendor,,
+How long is the warranty?,no_vendor,,
+When do we have to pay?,no_vendor,,
+How fast is delivery?,no_vendor,,
+How do we end the contract?,no_vendor,,

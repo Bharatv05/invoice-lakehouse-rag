@@ -1,0 +1,51 @@
+question,kind,expected,source,answer,correct
+How many days do we have to pay V015?,answerable,15.0,V015-payment-terms,You must pay Yadav Foods Pvt. Ltd. within 15 days of the invoice date. [V015-payment-terms],True
+What are the payment terms for V018?,answerable,60.0,V018-payment-terms,Invoices from Boase Steels must be paid within 60 days of the invoice date [V018-payment-terms].,True
+When is an invoice from V020 due?,answerable,15.0,V020-payment-terms,Invoices from Chaudhuri Chemicals must be paid within 15 days of the invoice date. [V020-payment-terms],True
+How long can we wait before paying V019?,answerable,60.0,V019-payment-terms,Invoices from Kari & Mann Pvt. Ltd. must be paid within 60 days of the invoice date. [V019-payment-terms],True
+How many days do we have to pay V007?,answerable,15.0,V007-payment-terms,Invoices from Sen Chemicals must be paid within 15 days of the invoice date. [V007-payment-terms],True
+What are the payment terms for V003?,answerable,15.0,V003-payment-terms,Invoices from Chahal Enterprises must be paid within 15 days of the invoice date [V003-payment-terms].,True
+When is an invoice from V013 due?,answerable,15.0,V013-payment-terms,Invoices from Padmanabhan Constructions must be paid within 15 days of the invoice date. [V013-payment-terms],True
+How long can we wait before paying V009?,answerable,15.0,V009-payment-terms,Invoices from Oak Logistics Private Limited must be paid within 15 days of the invoice date. [V009-payment-terms],True
+What is the late payment penalty for V016?,answerable,2.5,V016-late-payment,The late payment penalty is 2.5% per month on the unpaid amount. [V016-late-payment],True
+What happens if we pay V006 late?,answerable,2.0,V006-late-payment,"If payment is late, a penalty of 2.0% per month applies to the unpaid amount. [V006-late-payment]",True
+How much extra does V004 charge on overdue invoices?,answerable,2.5,V004-late-payment,A penalty of 2.5% per month applies to the unpaid amount for late payments. [V004-late-payment],True
+What monthly fee applies if we miss V015's due date?,answerable,2.0,V015-late-payment,A penalty of 2.0% per month applies to the unpaid amount if payment is late. [V015-late-payment],True
+What is the late payment penalty for V010?,answerable,2.5,V010-late-payment,The late payment penalty for Kale Traders Ltd. is 2.5% per month on the unpaid amount [V010-late-payment].,True
+What happens if we pay V003 late?,answerable,2.5,V003-late-payment,"If payment is late, a penalty of 2.5% per month applies to the unpaid amount. [V003-late-payment]",True
+How much extra does V002 charge on overdue invoices?,answerable,2.0,V002-late-payment,A penalty of 2.0% per month applies to the unpaid amount for late payments [V002-late-payment].,True
+What monthly fee applies if we miss V009's due date?,answerable,1.5,V009-late-payment,A penalty of 1.5% per month applies to the unpaid amount if payment is late. [V009-late-payment],True
+How fast does V002 deliver?,answerable,5.0,V002-delivery,Kapoor Chemicals Pvt. Ltd. will deliver goods within 5 days of receiving a purchase order. [V002-delivery],True
+What is the delivery time for V013?,answerable,14.0,V013-delivery,Padmanabhan Constructions will deliver goods within 14 days of receiving a purchase order [V013-delivery].,True
+How soon will goods arrive from V015?,answerable,10.0,V015-delivery,Yadav Foods Pvt. Ltd. will deliver goods within 10 days of receiving a purchase order. [V015-delivery],True
+How many days after a purchase order does V006 ship goods?,answerable,14.0,V006-delivery,Issac Limited will deliver goods within 14 days of receiving a purchase order. [V006-delivery],True
+How fast does V001 deliver?,answerable,14.0,V001-delivery,Bakshi Enterprises Private Limited will deliver goods within 14 days of receiving a purchase order. [V001-delivery],True
+What is the delivery time for V014?,answerable,14.0,V014-delivery,Bassi Pharmaceuticals will deliver goods within 14 days of receiving a purchase order. [V014-delivery],True
+How soon will goods arrive from V009?,answerable,14.0,V009-delivery,Goods from Oak Logistics Private Limited will be delivered within 14 days of receiving a purchase order. [V009-delivery],True
+How many days after a purchase order does V020 ship goods?,answerable,10.0,V020-delivery,Chaudhuri Chemicals will deliver goods within 10 days of receiving a purchase order [V020-delivery].,True
+How long is the warranty from V002?,answerable,12.0,V002-warranty,The warranty covers goods for 12 months from the delivery date. [V002-warranty],True
+How many months are goods from V020 covered?,answerable,12.0,V020-warranty,Goods from V020 are covered by a warranty of 12 months from the delivery date [V020-warranty].,True
+"If a product from V007 breaks, how long are we protected?",answerable,6.0,V007-warranty,Goods are covered by a warranty of 6 months from the delivery date. [V007-warranty],True
+What guarantee period does V008 offer?,answerable,6.0,V008-warranty,Goods from Ahuja Pharmaceuticals Pvt. Ltd. are covered by a 6-month warranty from the delivery date. [V008-warranty],True
+How long is the warranty from V001?,answerable,6.0,V001-warranty,The warranty covers goods for 6 months from the delivery date. [V001-warranty],True
+How many months are goods from V013 covered?,answerable,12.0,V013-warranty,Goods from V013 are covered by a warranty of 12 months from the delivery date [V013-warranty].,True
+"If a product from V017 breaks, how long are we protected?",answerable,18.0,V017-warranty,Goods are covered by a warranty of 18 months from the delivery date. [V017-warranty],True
+What guarantee period does V006 offer?,answerable,12.0,V006-warranty,Issac Limited offers a warranty of 12 months from the delivery date [V006-warranty].,True
+How do we end the contract with V015?,answerable,90.0,V015-termination,Either party may end the contract by giving 90 days of written notice [V015-termination].,True
+What notice period does V019 need?,answerable,60.0,V019-termination,Either party may end the contract by giving 60 days of written notice. [V019-termination],True
+How many days of notice to cancel with V007?,answerable,90.0,V007-termination,Either party may end the contract by giving 90 days of written notice. [V007-termination],True
+How early must we tell V017 that we are leaving?,answerable,90.0,V017-termination,You must give 90 days of written notice to end the contract. [V017-termination],True
+How do we end the contract with V008?,answerable,90.0,V008-termination,Either party may end this contract by giving 90 days of written notice. [V008-termination],True
+What notice period does V011 need?,answerable,90.0,V011-termination,Either party may end this contract by giving 90 days of written notice. [V011-termination],True
+How many days of notice to cancel with V005?,answerable,30.0,V005-termination,Either party may end the contract by giving 30 days of written notice. [V005-termination],True
+How early must we tell V016 that we are leaving?,answerable,60.0,V016-termination,Either party may end the contract by giving 60 days of written notice. [V016-termination],True
+How much did we spend with V001?,not_found,,,I couldn't find that in the contracts.,True
+Who is the CEO of V003?,not_found,,,I couldn't find that in the contracts.,True
+What discount does V015 give on large orders?,not_found,,,I couldn't find that in the contracts.,True
+What is the phone number of V009?,not_found,,,I couldn't find that in the contracts.,True
+Which city is V014 based in?,not_found,,,I couldn't find that in the contracts.,True
+What is the late payment penalty?,no_vendor,,,"Please name one vendor by ID, such as V001.",True
+How long is the warranty?,no_vendor,,,"Please name one vendor by ID, such as V001.",True
+When do we have to pay?,no_vendor,,,"Please name one vendor by ID, such as V001.",True
+How fast is delivery?,no_vendor,,,"Please name one vendor by ID, such as V001.",True
+How do we end the contract?,no_vendor,,,"Please name one vendor by ID, such as V001.",True
